@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
+import Link from "next/link";
 import { PATTERNS } from "@/lib/patterns";
 import { CTA_OPTIONS } from "@/lib/cta";
 import { TONE_OPTIONS } from "@/lib/tone";
@@ -121,6 +122,12 @@ export default function Home() {
         <p className="mt-3 text-sm text-plum-deep/70">
           今日のネタ・出来事から、投稿の下書きを3案つくります
         </p>
+        <Link
+          href="/projects"
+          className="mt-3 inline-block text-xs text-plum-deep/60 hover:text-plum-deep underline"
+        >
+          企画〜検証まで管理するプロジェクトツールはこちら →
+        </Link>
       </header>
 
       <section className="mb-6">
